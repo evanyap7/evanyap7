@@ -63,7 +63,7 @@ A family or church group reads one Bible plan together, each person in their own
 </picture></a></p>
 
 A fan taps a borderline call and sees the match replayed as if it had gone the other way, with the change in win chance and its 95% interval. All clubs and players are synthetic. Built by a team of 3 for the Microsoft x Premier League hackathon, with an 18-language interface.<br>
-[Code](https://github.com/evanyap7/Parallel-Match) · [Live app](https://pm-web.agreeableflower-13af161d.japaneast.azurecontainerapps.io/) · [Demo video](https://youtu.be/Qt4DRwWWmOo)
+[Code](https://github.com/evanyap7/Parallel-Match) · [Demo video](https://youtu.be/Qt4DRwWWmOo)
 
 **Also:** the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the top 5 of 100 entries and was pitched live to the CEO; and an [AI research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
 
