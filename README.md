@@ -18,8 +18,11 @@ Open to **AI and software engineering internships** · Singapore · [Portfolio](
 
 <a href="https://telegram-personal-assistant-sigma.vercel.app"><img src="assets/ego-voice-demo.png" width="860" alt="EGO's interactive demo. A Telegram voice memo, 'Spent 45 dollars on petrol at Shell', is transcribed, recognised as an expense and logged as SGD 45.00 under Transport, and the bot replies with a card to change the category or undo."></a>
 
+<a href="https://github.com/evanyap7/telegram-personal-assistant"><img src="assets/ego-avatar.gif" width="112" align="left" alt="EGO's animated avatar: a cartoon character in a navy suit, red tie and sunglasses, turning its head."></a>
 An orchestrator agent that turns a text, photo or voice message into actions: expenses, calendar, to-dos, email drafts and bill splits. Haiku classifies, Sonnet orchestrates and Opus is the last resort, behind prompt-injection guardrails. Built solo; the routing eval was last re-run on 3 Nov 2026.<br>
 [Code](https://github.com/evanyap7/telegram-personal-assistant) · [Interactive demo](https://telegram-personal-assistant-sigma.vercel.app)
+
+<br clear="left">
 
 <p><a href="https://github.com/evanyap7/chaperone"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
