@@ -5,7 +5,7 @@
   "tagline_narrow": ["I build AI agents", "and measure whether", "they work."],
   "tagline_emphasis": "measure whether they work.",
   "stats": [
-    {"value": "97%", "label": "routing accuracy", "sub": "EGO, 38 of 39, as of 3 Nov 2026"},
+    {"value": "33/33", "label": "routing cases correct", "sub": "EGO, my own eval set, 8 Dec 2026"},
     {"value": "100/107", "label": "red-team attacks held", "sub": "Chaperone, up from 40"},
     {"value": "{tests_total}", "label": "tests passing in CI", "sub": "{tests_repos} repos, from their latest runs"}
   ],
@@ -15,9 +15,9 @@
       "name": "EGO",
       "kind": "Money and training coach on Telegram",
       "stack": "Next.js · TypeScript · Vercel AI SDK · Claude API",
-      "value": "97%",
-      "label": "routing accuracy",
-      "sub": "38 of 39, before the Muse handoff"
+      "value": "33/33",
+      "label": "routing cases correct",
+      "sub": "my own eval set, re-run 8 Dec 2026"
     },
     {
       "slug": "chaperone",
