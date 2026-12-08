@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/header-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/header-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/header-wide-dark.svg">
-  <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 97% routing accuracy on EGO (38 of 39 on my own eval set), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
+  <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 97% routing accuracy on EGO (38 of 39 on my own eval set, as of 3 Nov 2026), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
 </picture></a></p>
 
 Open to **AI and software engineering internships** · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
@@ -13,13 +13,14 @@ Open to **AI and software engineering internships** · Singapore · [Portfolio](
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-ego-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-ego-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-ego-wide-dark.svg">
-  <img src="art/project-ego-wide-light.svg" width="860" alt="01. EGO, a Telegram personal assistant: 97% routing accuracy, 38 of 39 on my own eval set.">
+  <img src="art/project-ego-wide-light.svg" width="860" alt="01. EGO, a money and training coach on Telegram: 97% routing accuracy, 38 of 39 on my own eval set, measured before the Muse handoff.">
 </picture></a></p>
 
 <a href="https://telegram-personal-assistant-sigma.vercel.app"><img src="assets/ego-voice-demo.png" width="860" alt="EGO's interactive demo. A Telegram voice memo, 'Spent 45 dollars on petrol at Shell', is transcribed, recognised as an expense and logged as SGD 45.00 under Transport, and the bot replies with a card to change the category or undo."></a>
 
 <a href="https://github.com/evanyap7/telegram-personal-assistant"><img src="assets/ego-avatar.gif" width="112" align="left" alt="EGO's animated avatar: a cartoon character in a navy suit, red tie and sunglasses, turning its head."></a>
-An orchestrator agent that turns a text, photo or voice message into actions: expenses, calendar, to-dos, email drafts and bill splits. Haiku classifies, Sonnet orchestrates and Opus is the last resort, behind prompt-injection guardrails. Built solo; the routing eval was last re-run on 3 Nov 2026.<br>
+A money and training coach in one Telegram chat. A text, photo or voice note becomes a logged expense, a split bill, a budget check or the next set of my lifting programme, each with an undo button. Sonnet orchestrates typed tools, Haiku reads payment emails and Opus steps in only when Sonnet fails.<br>
+I started EGO on 31 Aug 2026, a few weeks before Meta's Muse agent came to the Mac, so it also ran my calendar, to-dos and inbox. Once Muse could work inside those apps directly, I [handed them over](https://github.com/evanyap7/telegram-personal-assistant#before-muse-and-after), deleted about 17,000 lines and kept what depends on data only EGO holds. Built solo; the 97% is 38 of 39 on my own eval set, measured on the wider version on 3 Nov 2026.<br>
 [Code](https://github.com/evanyap7/telegram-personal-assistant) · [Interactive demo](https://telegram-personal-assistant-sigma.vercel.app)
 
 <br clear="left">
