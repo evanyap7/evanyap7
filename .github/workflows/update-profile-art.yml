@@ -2,7 +2,7 @@ name: Update profile art
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 1 * * *" # daily, 09:17 Singapore time
   workflow_dispatch:
 
 permissions:
@@ -11,20 +11,24 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r scripts/requirements.txt
-      - run: python scripts/fetch_contributions.py evanyap7
-      - run: python scripts/render_heatmap_svg.py
+      - run: python scripts/fetch_scoreboard.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python scripts/render_profile_art.py
       # Backpressure: never auto-commit data or art that fails the checks.
       - run: python -m unittest discover -s tests -v
+      # Commits only when a count changed, and always as the Actions bot. Committing under a person's
+      # identity would count as their contribution on every run and keep their streak alive artificially.
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: refresh contribution heatmap [skip ci]"
-          file_pattern: data/contributions.json contrib-heatmap.svg
-          commit_user_name: evanyap7
-          commit_user_email: evanyap7@gmail.com
-          commit_author: evanyap7 <evanyap7@gmail.com>
+          commit_message: "chore: refresh test scoreboard [skip ci]"
+          file_pattern: data/scoreboard.json art/*.svg
+          commit_user_name: github-actions[bot]
+          commit_user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>

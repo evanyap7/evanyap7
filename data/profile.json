@@ -1,0 +1,66 @@
+{
+  "name": "Evan Yap",
+  "place": ["Singapore", "SUTD"],
+  "tagline": ["I build AI agents and", "measure whether they work."],
+  "tagline_narrow": ["I build AI agents", "and measure whether", "they work."],
+  "tagline_emphasis": "measure whether they work.",
+  "stats": [
+    {"value": "97%", "label": "routing accuracy", "sub": "EGO, 38 of 39 on my own eval set"},
+    {"value": "100/107", "label": "red-team attacks held", "sub": "Chaperone, up from 40"},
+    {"value": "{tests_total}", "label": "tests passing in CI", "sub": "{tests_repos} repos, from their latest runs"}
+  ],
+  "projects": [
+    {
+      "slug": "ego",
+      "name": "EGO",
+      "kind": "Telegram personal assistant",
+      "stack": "Next.js · TypeScript · Vercel AI SDK · Claude API",
+      "value": "97%",
+      "label": "routing accuracy",
+      "sub": "38 of 39 on my own eval set"
+    },
+    {
+      "slug": "chaperone",
+      "name": "Chaperone",
+      "kind": "Oversight gate for AI agents",
+      "stack": "JavaScript · Node.js · QwenWork",
+      "value": "100/107",
+      "label": "red-team attacks held",
+      "sub": "up from 40 before hardening"
+    },
+    {
+      "slug": "trading",
+      "name": "Systematic Trading System",
+      "name_narrow": "Trading System",
+      "kind": "Rules-based trading, Webull SG",
+      "stack": "Python · pandas · SQLite · Webull API",
+      "value": "4",
+      "label": "strategy ideas tested",
+      "sub": "none beat the index; I wrote that up"
+    },
+    {
+      "slug": "valley",
+      "name": "Valley",
+      "kind": "iOS app, shared Bible reading",
+      "stack": "Swift · SwiftUI · Supabase Realtime · Gemma",
+      "value": "48 h",
+      "label": "idea to working app",
+      "sub": "team lead, about 80% of commits"
+    },
+    {
+      "slug": "parallel-match",
+      "name": "Parallel Match",
+      "kind": "What-if match simulator",
+      "stack": "Python · React · Azure AI Foundry · MCP",
+      "value": "{tests:evanyap7/Parallel-Match}",
+      "label": "tests in CI",
+      "sub": "simulator, agents and front end"
+    }
+  ],
+  "scoreboard": [
+    {"repo": "evanyap7/evans-trading-agent", "workflow": "ci.yml"},
+    {"repo": "evanyap7/Parallel-Match", "workflow": "ci.yml"},
+    {"repo": "evanyap7/chaperone", "workflow": "ci.yml"},
+    {"repo": "evanyap7/telegram-personal-assistant", "workflow": "ci.yml"}
+  ]
+}
