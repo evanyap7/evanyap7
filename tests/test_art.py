@@ -52,6 +52,29 @@ class Rendering(unittest.TestCase):
                 ratio = (max(fore, back) + 0.05) / (min(fore, back) + 0.05)
                 self.assertGreaterEqual(ratio, 4.5, f"{theme} {key} is {ratio:.2f}:1")
 
+    def test_motion_never_hides_content_when_it_does_not_run(self):
+        # Some renderers ignore CSS animation and some readers turn it off. Either way the resting state,
+        # which is everything outside @keyframes, must be the finished picture.
+        animated = 0
+        for name, body in art.render_all(PROFILE, BOARD).items():
+            resting = re.sub(r"@keyframes \w+\{(?:[^{}]*\{[^{}]*\})*\}", "", body)
+            self.assertNotIn("@keyframes", resting, name)
+            self.assertNotRegex(resting, r'opacity[:=]"?0(?![.\d])', f"{name} rests invisible")
+            if "animation:" in body:
+                animated += 1
+                self.assertIn("prefers-reduced-motion:reduce", body, name)
+        self.assertGreater(animated, 0)
+
+    def test_an_award_is_shown_on_its_project_strip_only(self):
+        for index, project in enumerate(PROFILE["projects"], 1):
+            for narrow in (False, True):
+                words = " ".join(ET.fromstring(art.strip(project, index, BOARD, "dark", narrow)).itertext())
+                if "award" in project:
+                    self.assertIn(project["award"].upper(), words)
+                else:
+                    self.assertNotIn("AWARD", words)
+                    self.assertNotIn("FINALIST", words)
+
     def test_committed_art_matches_the_data(self):
         for name, body in art.render_all(PROFILE, BOARD).items():
             self.assertEqual((ROOT / "art" / name).read_text(), body, f"{name} is stale: run render_profile_art.py")

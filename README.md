@@ -25,10 +25,10 @@ An orchestrator agent that turns a text, photo or voice message into actions: ex
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-chaperone-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-chaperone-wide-dark.svg">
-  <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening.">
+  <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening. Top 10 finalist.">
 </picture></a></p>
 
-A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. Built for the QwenWork x Hashmeta AI One-Person Company Hackathon, AI Governance track.<br>
+A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 10 finalist** in the QwenWork x Hashmeta AI One-Person Company Hackathon, AI Governance track.<br>
 [Code](https://github.com/evanyap7/chaperone) · [Live app](https://uq2xhx6u.qwenwork.page) · [Demo video](https://youtu.be/qWG_s49Qczc)
 
 <p><a href="https://github.com/evanyap7/evans-trading-agent"><picture>
@@ -45,10 +45,10 @@ A ~7,500-line Python system for Webull SG. Strategies only propose; deterministi
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-valley-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-valley-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-valley-wide-dark.svg">
-  <img src="art/project-valley-wide-light.svg" width="860" alt="04. Valley, an iOS app for shared Bible reading: 48 hours from idea to working app, as team lead with about 80% of the commits.">
+  <img src="art/project-valley-wide-light.svg" width="860" alt="04. Valley, an iOS app for shared Bible reading: 48 hours from idea to working app, as team lead with about 80% of the commits. People's Choice Award.">
 </picture></a></p>
 
-A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 3; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
+A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 3, where it won the **People's Choice Award**; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
 [Code](https://github.com/evanyap7/Valley) · [Demo video](https://youtu.be/yOhnSBFlQps)
 
 <p><a href="https://github.com/evanyap7/Parallel-Match"><picture>

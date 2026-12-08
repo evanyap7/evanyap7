@@ -27,6 +27,25 @@ THEMES = {
 }
 TEXT_COLOURS = ("ink", "mute", "accent", "ok")
 
+# Motion is CSS only (GitHub strips scripts). Every rule animates *from* a hidden or offset state with
+# fill-mode "both", so a renderer that ignores animation, or a reader who asked for less motion, sees the
+# finished picture and never a blank one.
+EASE = "cubic-bezier(.2,.7,.2,1)"
+RISE = (
+    "@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}"
+    f".r{{animation:rise .7s {EASE} both}}"
+)
+PING = (
+    "@keyframes ping{0%{transform:scale(1);opacity:.6}75%,100%{transform:scale(2.6);opacity:0}}"
+    ".p{transform-box:fill-box;transform-origin:center;animation:ping 2.8s ease-out infinite}"
+)
+CALM = "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
+
+
+def rise(parts, delay):
+    """Wrap parts so they fade up into place once, `delay` seconds after the image loads."""
+    return f'<g class="r" style="animation-delay:{delay:.2f}s">' + "".join(parts) + "</g>"
+
 
 def text(x, y, body, font, size, fill, anchor=None, spacing=None, weight=None, raw=False):
     """One <text>. `body` is escaped unless raw=True (used when it already holds <tspan>s)."""
@@ -48,8 +67,10 @@ def hline(x1, x2, y, colour):
     return f'<line x1="{x1}" x2="{x2}" y1="{y}" y2="{y}" stroke="{colour}"/>'
 
 
-def svg(width, height, label, c, parts):
+def svg(width, height, label, c, parts, motion=""):
     style = f".s{{font-family:{SERIF}}}.m{{font-family:{MONO}}}.n{{font-family:{SANS}}}"
+    if motion:
+        style += motion + CALM
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-label={quoteattr(label)}>'
@@ -110,51 +131,92 @@ def header(p, board, theme, narrow):
         width, pad, lines, size, top, lead = 360, 24, p["tagline_narrow"], 29, 86, 36
     else:
         width, pad, lines, size, top, lead = 860, 44, p["tagline"], 42, 114, 50
-    parts = masthead(p, c, pad, 42 if narrow else 50, 11 if narrow else 12)
+    # Entrance, played once: masthead, then the tagline line by line, the rule draws across, the numbers land.
+    parts = [rise(masthead(p, c, pad, 42 if narrow else 50, 11 if narrow else 12), 0)]
     for i, line in enumerate(emphasised(lines, p["tagline_emphasis"])):
-        parts.append(text(pad, top + i * lead, line, "s", size, c["ink"], raw=True))
+        parts.append(rise([text(pad, top + i * lead, line, "s", size, c["ink"], raw=True)], 0.12 + i * 0.14))
     rule = top + (len(lines) - 1) * lead + (26 if narrow else 36)
-    parts.append(hline(pad, width - pad, rule, c["rule"]))
+    span_len = width - 2 * pad
+    landed = 0.25 + len(lines) * 0.14
+    parts.append(
+        f'<line class="d" style="animation-delay:{landed:.2f}s" x1="{pad}" x2="{width - pad}" y1="{rule}" '
+        f'y2="{rule}" stroke="{c["rule"]}" stroke-dasharray="{span_len}"/>'
+    )
+    draw = (
+        f"@keyframes draw{{from{{stroke-dashoffset:{span_len}}}to{{stroke-dashoffset:0}}}}"
+        f".d{{animation:draw .9s {EASE} both}}"
+    )
     if narrow:
         for i, s in enumerate(stats):
             base = rule + i * 84
+            block = [
+                text(pad, base + 40, s["value"], "s", 32, c["accent"]),
+                text(pad, base + 58, s["label"].upper(), "m", 11, c["ink"], spacing="0.9"),
+                text(pad, base + 74, s["sub"], "n", 12, c["mute"]),
+            ]
             if i:
-                parts.append(hline(pad, width - pad, base, c["rule"]))
-            parts.append(text(pad, base + 40, s["value"], "s", 32, c["accent"]))
-            parts.append(text(pad, base + 58, s["label"].upper(), "m", 11, c["ink"], spacing="0.9"))
-            parts.append(text(pad, base + 74, s["sub"], "n", 12, c["mute"]))
+                block.append(hline(pad, width - pad, base, c["rule"]))
+            parts.append(rise(block, landed + 0.3 + i * 0.16))
         height = rule + len(stats) * 84 + 6
     else:
-        column = (width - 2 * pad) / len(stats)
+        column = span_len / len(stats)
         for i, s in enumerate(stats):
             x = round(pad + i * column + (20 if i else 0))
+            block = [
+                text(x, rule + 58, s["value"], "s", 44, c["accent"]),
+                text(x, rule + 82, s["label"].upper(), "m", 11, c["ink"], spacing="0.9"),
+                text(x, rule + 100, s["sub"], "n", 12.5, c["mute"]),
+            ]
             if i:
-                parts.append(
+                block.append(
                     f'<line x1="{x - 20}" x2="{x - 20}" y1="{rule + 20}" y2="{rule + 102}" stroke="{c["rule"]}"/>'
                 )
-            parts.append(text(x, rule + 58, s["value"], "s", 44, c["accent"]))
-            parts.append(text(x, rule + 82, s["label"].upper(), "m", 11, c["ink"], spacing="0.9"))
-            parts.append(text(x, rule + 100, s["sub"], "n", 12.5, c["mute"]))
+            parts.append(rise(block, landed + 0.3 + i * 0.16))
         height = rule + 124
-    return svg(width, height, label, c, parts)
+    return svg(width, height, label, c, parts, RISE + draw)
+
+
+def ribbon(award, right, height, size, c):
+    """An award tab hanging from the strip's top edge, with a sheen that crosses it every few seconds."""
+    width = round(len(award) * (size * 0.62 + 1.1) + 30)
+    x, r = right - width, 7
+    tab = f"M{x},0h{width}v{height - r}a{r},{r} 0 0 1 -{r},{r}h-{width - 2 * r}a{r},{r} 0 0 1 -{r},-{r}z"
+    travel = width + 90
+    parts = [
+        f'<clipPath id="tab"><path d="{tab}"/></clipPath>',
+        f'<path d="{tab}" fill="{c["accent"]}"/>',
+        text(x + width / 2, round(height * 0.68), award.upper(), "m", size, c["bg"], anchor="middle", spacing="1.1",
+             weight="700"),
+        # The glint rests outside the clip, so a renderer without animation never shows it.
+        f'<g clip-path="url(#tab)"><g transform="skewX(-20)"><rect class="g" x="{x - 50}" y="-6" width="20" '
+        f'height="{height + 12}" fill="#fff" opacity="0.35"/></g></g>',
+    ]
+    motion = (
+        f"@keyframes glint{{0%,78%{{transform:translateX(0)}}100%{{transform:translateX({travel}px)}}}}"
+        ".g{animation:glint 5.5s ease-in-out infinite}"
+    )
+    return parts, motion
 
 
 def strip(project, index, board, theme, narrow):
     c = THEMES[theme]
     value, sub = fill_in(project["value"], board), fill_in(project["sub"], board)
+    award = project.get("award")
     label = f"{project['name']}: {project['kind']}. {value} {project['label']}, {sub}."
+    if award:
+        label += f" {award}."
     kind = span(f"{index:02d}", fill=c["accent"], font_weight="700") + span("  " + project["kind"].upper())
     if narrow:
-        width, height, pad = 360, 158, 22
+        width, height, pad = 360, 168, 22
         right = width - pad
         parts = [
-            text(pad, 34, kind, "m", 10.5, c["mute"], spacing="0.9", raw=True),
-            text(pad, 68, project.get("name_narrow", project["name"]), "s", 26, c["ink"]),
-            text(pad, 90, project["stack"], "n", 11.5, c["mute"]),
-            hline(pad, right, 104, c["rule"]),
-            text(pad, 141, value, "s", 32, c["accent"]),
-            text(right, 127, project["label"].upper(), "m", 10.5, c["ink"], anchor="end", spacing="0.9"),
-            text(right, 143, sub, "n", 11.5, c["mute"], anchor="end"),
+            text(pad, 44, kind, "m", 10.5, c["mute"], spacing="0.9", raw=True),
+            text(pad, 78, project.get("name_narrow", project["name"]), "s", 26, c["ink"]),
+            text(pad, 100, project["stack"], "n", 11.5, c["mute"]),
+            hline(pad, right, 114, c["rule"]),
+            text(pad, 151, value, "s", 32, c["accent"]),
+            text(right, 137, project["label"].upper(), "m", 10.5, c["ink"], anchor="end", spacing="0.9"),
+            text(right, 153, sub, "n", 11.5, c["mute"], anchor="end"),
         ]
     else:
         width, height, pad = 860, 128, 36
@@ -167,7 +229,11 @@ def strip(project, index, board, theme, narrow):
             text(right, 97, project["label"].upper(), "m", 11, c["ink"], anchor="end", spacing="1.1"),
             text(right, 114, sub, "n", 12.5, c["mute"], anchor="end"),
         ]
-    return svg(width, height, label, c, parts)
+    motion = ""
+    if award:
+        tab, motion = ribbon(award, right, 22 if narrow else 25, 9.5 if narrow else 10.5, c)
+        parts += tab
+    return svg(width, height, label, c, parts, motion)
 
 
 def _when(iso):
@@ -202,11 +268,18 @@ def scoreboard(board, theme, narrow):
         passing = r["conclusion"] == "success"
         state, colour = ("passing", c["ok"]) if passing else ("failing", c["accent"])
         y = top + i * pitch
+        cx, cy, radius = (pad + 4, y + 36, 3.5) if narrow else (646, y + 20, 4)
+        if passing:
+            # A slow "live" ping behind each passing dot. At rest it hides under the dot it copies.
+            parts.append(
+                f'<circle class="p" style="animation-delay:{i * 0.45:.2f}s" cx="{cx}" cy="{cy}" r="{radius}" '
+                f'fill="{colour}"/>'
+            )
         if narrow:
             parts += [
                 text(pad, y + 22, name, "m", 12.5, c["ink"]),
                 text(right, y + 22, f"{count:,} {unit}", "m", 12.5, c["ink"], anchor="end", weight="700"),
-                f'<circle cx="{pad + 4}" cy="{y + 36}" r="3.5" fill="{colour}"/>',
+                f'<circle cx="{cx}" cy="{cy}" r="{radius}" fill="{colour}"/>',
                 text(pad + 14, y + 40, state, "m", 11, c["mute"]),
                 text(right, y + 40, _when(r["run_date"]), "m", 11, c["mute"], anchor="end"),
             ]
@@ -215,7 +288,7 @@ def scoreboard(board, theme, narrow):
                 text(pad, y + 25, name, "m", 14, c["ink"]),
                 text(540, y + 26, f"{count:,}", "s", 21, c["ink"], anchor="end"),
                 text(549, y + 25, unit, "m", 12, c["mute"]),
-                f'<circle cx="646" cy="{y + 20}" r="4" fill="{colour}"/>',
+                f'<circle cx="{cx}" cy="{cy}" r="{radius}" fill="{colour}"/>',
                 text(658, y + 25, state, "m", 12, c["ink"]),
                 text(right, y + 25, _when(r["run_date"]), "m", 12, c["mute"], anchor="end"),
             ]
@@ -234,7 +307,7 @@ def scoreboard(board, theme, narrow):
             text(549, foot + 34, summary, "m", 12, c["ink"]),
         ]
         height = foot + 58
-    return svg(width, height, label, c, parts)
+    return svg(width, height, label, c, parts, PING)
 
 
 def render_all(profile, board):
