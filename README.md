@@ -1,62 +1,62 @@
-<a href="https://www.evanyap.com/"><picture>
+<p><a href="https://www.evanyap.com/"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/header-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/header-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/header-wide-dark.svg">
   <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 97% routing accuracy on EGO (38 of 39 on my own eval set), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
-</picture></a>
+</picture></a></p>
 
 Open to **AI and software engineering internships** · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
 
 ## Selected work
 
-<a href="https://github.com/evanyap7/telegram-personal-assistant"><picture>
+<p><a href="https://github.com/evanyap7/telegram-personal-assistant"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-ego-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-ego-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-ego-wide-dark.svg">
   <img src="art/project-ego-wide-light.svg" width="860" alt="01. EGO, a Telegram personal assistant: 97% routing accuracy, 38 of 39 on my own eval set.">
-</picture></a>
+</picture></a></p>
 
 <a href="https://telegram-personal-assistant-sigma.vercel.app"><img src="assets/ego-voice-demo.png" width="860" alt="EGO's interactive demo. A Telegram voice memo, 'Spent 45 dollars on petrol at Shell', is transcribed, recognised as an expense and logged as SGD 45.00 under Transport, and the bot replies with a card to change the category or undo."></a>
 
 An orchestrator agent that turns a text, photo or voice message into actions: expenses, calendar, to-dos, email drafts and bill splits. Haiku classifies, Sonnet orchestrates and Opus is the last resort, behind prompt-injection guardrails. Built solo; the routing eval was last re-run on 3 Nov 2026.<br>
 [Code](https://github.com/evanyap7/telegram-personal-assistant) · [Interactive demo](https://telegram-personal-assistant-sigma.vercel.app)
 
-<a href="https://github.com/evanyap7/chaperone"><picture>
+<p><a href="https://github.com/evanyap7/chaperone"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-chaperone-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-chaperone-wide-dark.svg">
   <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening.">
-</picture></a>
+</picture></a></p>
 
 A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. Built for the QwenWork x Hashmeta AI One-Person Company Hackathon, AI Governance track.<br>
 [Code](https://github.com/evanyap7/chaperone) · [Live app](https://uq2xhx6u.qwenwork.page) · [Demo video](https://youtu.be/qWG_s49Qczc)
 
-<a href="https://github.com/evanyap7/evans-trading-agent"><picture>
+<p><a href="https://github.com/evanyap7/evans-trading-agent"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-trading-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-trading-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-trading-wide-dark.svg">
   <img src="art/project-trading-wide-light.svg" width="860" alt="03. Systematic Trading System for Webull SG: 4 strategy ideas tested. None beat the index, and I wrote that up.">
-</picture></a>
+</picture></a></p>
 
 A ~7,500-line Python system for Webull SG. Strategies only propose; deterministic code sizes and risk-checks every order (2% daily-loss stop, 5% drawdown breaker, kill switch). I tested four ideas, including SEC Form 4 insider buying, on a walk-forward harness with deflated Sharpe and look-ahead tests. None beat the index, and the write-ups say so. Live trading has been paused since 1 Oct 2026.<br>
 [Code](https://github.com/evanyap7/evans-trading-agent)
 
-<a href="https://github.com/evanyap7/Valley"><picture>
+<p><a href="https://github.com/evanyap7/Valley"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-valley-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-valley-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-valley-wide-dark.svg">
   <img src="art/project-valley-wide-light.svg" width="860" alt="04. Valley, an iOS app for shared Bible reading: 48 hours from idea to working app, as team lead with about 80% of the commits.">
-</picture></a>
+</picture></a></p>
 
 A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 3; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
 [Code](https://github.com/evanyap7/Valley) · [Demo video](https://youtu.be/yOhnSBFlQps)
 
-<a href="https://github.com/evanyap7/Parallel-Match"><picture>
+<p><a href="https://github.com/evanyap7/Parallel-Match"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-parallel-match-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-parallel-match-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-parallel-match-wide-dark.svg">
   <img src="art/project-parallel-match-wide-light.svg" width="860" alt="05. Parallel Match, a what-if match simulator, with a live count of its tests in CI across the simulator, agents and front end.">
-</picture></a>
+</picture></a></p>
 
 A fan taps a borderline call and sees the match replayed as if it had gone the other way, with the change in win chance and its 95% interval. All clubs and players are synthetic. Built by a team of 3 for the Microsoft x Premier League hackathon, with an 18-language interface.<br>
 [Code](https://github.com/evanyap7/Parallel-Match) · [Live app](https://pm-web.agreeableflower-13af161d.japaneast.azurecontainerapps.io/) · [Demo video](https://youtu.be/Qt4DRwWWmOo)
@@ -74,11 +74,11 @@ BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUT
 
 Off-duty: HYROX and powerlifting, guitar, floorball captain, coffee.
 
-<a href="data/scoreboard.json"><picture>
+<p><a href="data/scoreboard.json"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/scoreboard-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/scoreboard-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/scoreboard-wide-dark.svg">
   <img src="art/scoreboard-wide-light.svg" width="860" alt="Test scoreboard: the number of tests passing in each project's latest CI run, with the date of that run.">
-</picture></a>
+</picture></a></p>
 
 <sub>Counted from the log of each repo's latest CI run, and refreshed daily by <a href=".github/workflows/update-profile-art.yml">a workflow</a> that commits only when a number changes.</sub>
