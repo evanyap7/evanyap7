@@ -29,10 +29,10 @@ I started EGO on 31 Aug 2026, a few weeks before Meta's Muse agent came to the M
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-chaperone-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-chaperone-wide-dark.svg">
-  <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening. Top 10 finalist.">
+  <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening. Top 9 of 250+.">
 </picture></a></p>
 
-A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 10 finalist** in the QwenWork x Hashmeta AI One-Person Company Hackathon, AI Governance track.<br>
+A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 9 of 250+ participants** in the QwenWork x Hashmeta AI One-Person Company Hackathon (AI Governance track), pitched live to four judges in the final.<br>
 [Code](https://github.com/evanyap7/chaperone) · [Live app](https://uq2xhx6u.qwenwork.page) · [Demo video](https://youtu.be/qWG_s49Qczc)
 
 <p><a href="https://github.com/evanyap7/evans-trading-agent"><picture>
