@@ -5,7 +5,7 @@
   <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 1st place at Daytona HackSprint Singapore with KenaCheck (Dec 2026), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
 </picture></a></p>
 
-Open to **AI and software engineering internships** · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
+Open to **AI, software and quant internships**, part-time or remote from Feb 2027 and full-time from Aug 2027 · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
 
 **Results**
 - **1st place**, Daytona HackSprint Singapore, Dec 2026, with [KenaCheck](https://github.com/evanyap7/kenacheck)
@@ -87,7 +87,7 @@ A fan taps a borderline call and sees the match replayed as if it had gone the o
 
 ## Background
 
-BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUTD, and one of 6 recipients of the Technology Entrepreneurship Programme Scholarship. Placed 2nd at the Vietnam Grand Challenge Hackathon as strategy lead for an AI anti-vishing platform ($350M TAM, 3-year financial model).
+BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUTD, and one of 6 recipients of the SUTD STEP Scholarship. Placed 2nd at the Vietnam Grand Challenge Hackathon as strategy lead for an AI anti-vishing platform ($350M TAM, 3-year financial model).
 
 - **Univers**, AI Business Consultant intern (Aug 2026 – present): built the retrieval-grounded ESG research agent above for energy and decarbonisation consultants, and modelled a client's HVAC energy consumption with a regression model.
 - **EvanYapFitness**, founder (Sep 2024 – Jan 2026): grew an online coaching business to 30 paying clients.
