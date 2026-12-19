@@ -21,11 +21,21 @@ Open to **AI and software engineering internships** · Singapore · [Portfolio](
 A relative forwards a suspicious SingPost, DBS or OCBC message. KenaCheck opens the link in a throwaway Daytona sandbox instead of on anyone's phone, reads what the page asks for, and returns a verdict in plain English and Simplified Chinese. Qwen Cloud gives the verdict, an open model on Nosana gives a second opinion that can raise the risk but never lower it, and the result lands in a family room on Alook. Each step lights up only if that service really ran. **1st place at Daytona HackSprint Singapore** (19 Dec 2026), built and demoed the same afternoon by a team of 2; 18 of 18 tests pass in CI.<br>
 [Code](https://github.com/evanyap7/kenacheck)
 
+<p><a href="https://github.com/evanyap7/chaperone"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/project-chaperone-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/project-chaperone-wide-dark.svg">
+  <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening. Top 9 of 250+.">
+</picture></a></p>
+
+A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 9 of 250+ participants** in the QwenWork x Hashmeta AI One-Person Company Hackathon (AI Governance track), pitched live to four judges in the final.<br>
+[Code](https://github.com/evanyap7/chaperone) · [Live app](https://uq2xhx6u.qwenwork.page) · [Demo video](https://youtu.be/qWG_s49Qczc)
+
 <p><a href="https://github.com/evanyap7/telegram-personal-assistant"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-ego-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-ego-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-ego-wide-dark.svg">
-  <img src="art/project-ego-wide-light.svg" width="860" alt="02. EGO, a money and training coach on Telegram: 33 of 33 routing cases correct on my own eval set, re-run 8 Dec 2026.">
+  <img src="art/project-ego-wide-light.svg" width="860" alt="03. EGO, a money and training coach on Telegram: 33 of 33 routing cases correct on my own eval set, re-run 8 Dec 2026.">
 </picture></a></p>
 
 <a href="https://telegram-personal-assistant-sigma.vercel.app"><img src="assets/ego-voice-demo.png" width="860" alt="EGO's interactive demo. A Telegram voice memo, 'Spent 45 dollars on petrol at Shell', is transcribed, recognised as an expense and logged as SGD 45.00 under Transport, and the bot replies with a card to change the category or undo."></a>
@@ -36,16 +46,6 @@ I started EGO on 31 Aug 2026, a few weeks before Meta's Muse agent came to the M
 [Code](https://github.com/evanyap7/telegram-personal-assistant) · [Interactive demo](https://telegram-personal-assistant-sigma.vercel.app)
 
 <br clear="left">
-
-<p><a href="https://github.com/evanyap7/chaperone"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="art/project-chaperone-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="art/project-chaperone-wide-dark.svg">
-  <img src="art/project-chaperone-wide-light.svg" width="860" alt="03. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening. Top 9 of 250+.">
-</picture></a></p>
-
-A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 9 of 250+ participants** in the QwenWork x Hashmeta AI One-Person Company Hackathon (AI Governance track), pitched live to four judges in the final.<br>
-[Code](https://github.com/evanyap7/chaperone) · [Live app](https://uq2xhx6u.qwenwork.page) · [Demo video](https://youtu.be/qWG_s49Qczc)
 
 <p><a href="https://github.com/evanyap7/evans-trading-agent"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-trading-narrow-dark.svg">

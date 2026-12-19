@@ -20,15 +20,6 @@
       "sub": "team of 2, built in one afternoon"
     },
     {
-      "slug": "ego",
-      "name": "EGO",
-      "kind": "Money and training coach on Telegram",
-      "stack": "Next.js · TypeScript · Vercel AI SDK · Claude API",
-      "value": "33/33",
-      "label": "routing cases correct",
-      "sub": "my own eval set, re-run 8 Dec 2026"
-    },
-    {
       "slug": "chaperone",
       "name": "Chaperone",
       "kind": "Oversight gate for AI agents",
@@ -37,6 +28,15 @@
       "value": "100/107",
       "label": "red-team attacks held",
       "sub": "up from 40 before hardening"
+    },
+    {
+      "slug": "ego",
+      "name": "EGO",
+      "kind": "Money and training coach on Telegram",
+      "stack": "Next.js · TypeScript · Vercel AI SDK · Claude API",
+      "value": "33/33",
+      "label": "routing cases correct",
+      "sub": "my own eval set, re-run 8 Dec 2026"
     },
     {
       "slug": "trading",
