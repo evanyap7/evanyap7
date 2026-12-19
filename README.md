@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/header-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/header-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/header-wide-dark.svg">
-  <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 33 of 33 routing cases correct on EGO (my own eval set, re-run 8 Dec 2026), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
+  <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 1st place at Daytona HackSprint Singapore with KenaCheck (Dec 2026), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
 </picture></a></p>
 
 Open to **AI and software engineering internships** · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)

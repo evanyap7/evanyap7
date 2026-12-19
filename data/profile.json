@@ -5,7 +5,7 @@
   "tagline_narrow": ["I build AI agents", "and measure whether", "they work."],
   "tagline_emphasis": "measure whether they work.",
   "stats": [
-    {"value": "33/33", "label": "routing cases correct", "sub": "EGO, my own eval set, 8 Dec 2026"},
+    {"value": "1st", "label": "place, Daytona HackSprint", "sub": "Singapore, Dec 2026, KenaCheck"},
     {"value": "100/107", "label": "red-team attacks held", "sub": "Chaperone, up from 40"},
     {"value": "{tests_total}", "label": "tests passing in CI", "sub": "{tests_repos} repos, from their latest runs"}
   ],
