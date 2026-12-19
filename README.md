@@ -25,7 +25,7 @@ Open to **AI, software and quant internships**, part-time or remote from Feb 202
 <a href="https://github.com/evanyap7/kenacheck"><img src="assets/kenacheck-first-place.jpg" width="860" alt="Evan Yap and Jia Wei standing under a screen that reads 1st place, JEWY, KenaCheck."></a>
 
 A relative forwards a suspicious SingPost, DBS or OCBC message. KenaCheck opens the link in a throwaway Daytona sandbox instead of on anyone's phone, reads what the page asks for, and returns a verdict in plain English and Simplified Chinese. Qwen Cloud gives the verdict, an open model on Nosana gives a second opinion that can raise the risk but never lower it, and the result lands in a family room on Alook. Each step lights up only if that service really ran. **1st place at Daytona HackSprint Singapore** (19 Dec 2026), built and demoed the same afternoon by a team of 2; 18 of 18 tests pass in CI.<br>
-[Code](https://github.com/evanyap7/kenacheck)
+[Code](https://github.com/evanyap7/kenacheck) · [Demo video](https://youtu.be/5OFc4-esvS8)
 
 <p><a href="https://github.com/evanyap7/chaperone"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
