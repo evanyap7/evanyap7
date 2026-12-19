@@ -5,7 +5,7 @@
   <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 1st place at Daytona HackSprint Singapore with KenaCheck (Dec 2026), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
 </picture></a></p>
 
-Open to **AI, software and quant internships**, part-time or remote from Feb 2027 and full-time from Aug 2027 · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
+Open to **AI, software and quant internships**, part-time or remote from Feb 2027, full-time from Aug 2027 · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
 
 **Results**
 - **1st place**, Daytona HackSprint Singapore, Dec 2026, with [KenaCheck](https://github.com/evanyap7/kenacheck)
