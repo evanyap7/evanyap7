@@ -2,28 +2,30 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/header-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/header-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/header-wide-dark.svg">
-  <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 33 of 33 routing cases correct on EGO (my own eval set, re-run 8 Dec 2026), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
+  <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 1st place at Daytona HackSprint Singapore with KenaCheck (Dec 2026), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
 </picture></a></p>
 
-Open to **AI and software engineering internships** · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
+Open to **AI, software and quant internships**, part-time or remote from Feb 2027, full-time from Aug 2027 · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
+
+**Results**
+- **1st place**, Daytona HackSprint Singapore, Dec 2026, with [KenaCheck](https://github.com/evanyap7/kenacheck)
+- **Top 9 of 250+ participants** (finalist), QwenWork x Hashmeta AI One-Person Company Hackathon, Dec 2026, with [Chaperone](https://github.com/evanyap7/chaperone)
+- **People's Choice Award**, Indigitous #HACK SG, Nov 2026, with [Valley](https://github.com/evanyap7/Valley)
+- Earlier: **2nd place** at the Vietnam Grand Challenge Hackathon, and **top 5 of 100 entries** in the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) challenge
 
 ## Selected work
 
-<p><a href="https://github.com/evanyap7/telegram-personal-assistant"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-ego-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="art/project-ego-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="art/project-ego-wide-dark.svg">
-  <img src="art/project-ego-wide-light.svg" width="860" alt="01. EGO, a money and training coach on Telegram: 33 of 33 routing cases correct on my own eval set, re-run 8 Dec 2026.">
+<p><a href="https://github.com/evanyap7/kenacheck"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-kenacheck-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/project-kenacheck-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/project-kenacheck-wide-dark.svg">
+  <img src="art/project-kenacheck-wide-light.svg" width="860" alt="01. KenaCheck, a scam link checker for families: 1st place at Daytona HackSprint Singapore, built in one afternoon by a team of 2.">
 </picture></a></p>
 
-<a href="https://telegram-personal-assistant-sigma.vercel.app"><img src="assets/ego-voice-demo.png" width="860" alt="EGO's interactive demo. A Telegram voice memo, 'Spent 45 dollars on petrol at Shell', is transcribed, recognised as an expense and logged as SGD 45.00 under Transport, and the bot replies with a card to change the category or undo."></a>
+<a href="https://github.com/evanyap7/kenacheck"><img src="assets/kenacheck-first-place.jpg" width="860" alt="Evan Yap and Jiawei standing under a screen that reads 1st place, JEWY, KenaCheck."></a>
 
-<a href="https://github.com/evanyap7/telegram-personal-assistant"><img src="assets/ego-avatar.gif" width="112" align="left" alt="EGO's animated avatar: a cartoon character in a navy suit, red tie and sunglasses, turning its head."></a>
-A money and training coach in one Telegram chat. A text, photo or voice note becomes a logged expense, a split bill, a budget check or the next set of my lifting programme, each with an undo button. Sonnet orchestrates typed tools, Haiku reads payment emails and Opus steps in only when Sonnet fails.<br>
-I started EGO on 31 Aug 2026, a few weeks before Meta's Muse agent came to the Mac, so it also ran my calendar, to-dos and inbox. Once Muse could work inside those apps directly, I [handed them over](https://github.com/evanyap7/telegram-personal-assistant#before-muse-and-after), deleted about 17,000 lines and kept what depends on data only EGO holds. Built solo. I re-ran the routing eval after the handoff, on 8 Dec 2026: 33 of 33 on [my own set](https://github.com/evanyap7/telegram-personal-assistant/blob/main/docs/benchmarks.md), six of them requests EGO must now leave to Muse. Before the handoff it scored 38 of 39.<br>
-[Code](https://github.com/evanyap7/telegram-personal-assistant) · [Interactive demo](https://telegram-personal-assistant-sigma.vercel.app)
-
-<br clear="left">
+A relative forwards a suspicious SingPost, DBS or OCBC message. KenaCheck opens the link in a throwaway Daytona sandbox instead of on anyone's phone, reads what the page asks for, and returns a verdict in plain English and Simplified Chinese. Qwen Cloud gives the verdict, an open model on Nosana gives a second opinion that can raise the risk but never lower it, and the result lands in a family room on Alook. Each step lights up only if that service really ran. **1st place at Daytona HackSprint Singapore** (19 Dec 2026), built and demoed the same afternoon by a team of 2; 18 of 18 tests pass in CI.<br>
+[Code](https://github.com/evanyap7/kenacheck)
 
 <p><a href="https://github.com/evanyap7/chaperone"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
@@ -35,11 +37,27 @@ I started EGO on 31 Aug 2026, a few weeks before Meta's Muse agent came to the M
 A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 9 of 250+ participants** in the QwenWork x Hashmeta AI One-Person Company Hackathon (AI Governance track), pitched live to four judges in the final.<br>
 [Code](https://github.com/evanyap7/chaperone) · [Live app](https://uq2xhx6u.qwenwork.page) · [Demo video](https://youtu.be/qWG_s49Qczc)
 
+<p><a href="https://github.com/evanyap7/telegram-personal-assistant"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-ego-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/project-ego-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/project-ego-wide-dark.svg">
+  <img src="art/project-ego-wide-light.svg" width="860" alt="03. EGO, a money and training coach on Telegram: 33 of 33 routing cases correct on my own eval set, re-run 8 Dec 2026.">
+</picture></a></p>
+
+<a href="https://telegram-personal-assistant-sigma.vercel.app"><img src="assets/ego-voice-demo.png" width="860" alt="EGO's interactive demo. A Telegram voice memo, 'Spent 45 dollars on petrol at Shell', is transcribed, recognised as an expense and logged as SGD 45.00 under Transport, and the bot replies with a card to change the category or undo."></a>
+
+<a href="https://github.com/evanyap7/telegram-personal-assistant"><img src="assets/ego-avatar.gif" width="112" align="left" alt="EGO's animated avatar: a cartoon character in a navy suit, red tie and sunglasses, turning its head."></a>
+A money and training coach in one Telegram chat. A text, photo or voice note becomes a logged expense, a split bill, a budget check or the next set of my lifting programme, each with an undo button. Sonnet orchestrates typed tools, Haiku reads payment emails and Opus steps in only when Sonnet fails.<br>
+I started EGO on 31 Aug 2026, a few weeks before Meta's Muse agent came to the Mac, so it also ran my calendar, to-dos and inbox. Once Muse could work inside those apps directly, I [handed them over](https://github.com/evanyap7/telegram-personal-assistant#before-muse-and-after), deleted about 17,000 lines and kept what depends on data only EGO holds. Built solo. I re-ran the routing eval after the handoff, on 8 Dec 2026: 33 of 33 on [my own set](https://github.com/evanyap7/telegram-personal-assistant/blob/main/docs/benchmarks.md), six of them requests EGO must now leave to Muse. Before the handoff it scored 38 of 39.<br>
+[Code](https://github.com/evanyap7/telegram-personal-assistant) · [Interactive demo](https://telegram-personal-assistant-sigma.vercel.app)
+
+<br clear="left">
+
 <p><a href="https://github.com/evanyap7/evans-trading-agent"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-trading-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-trading-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-trading-wide-dark.svg">
-  <img src="art/project-trading-wide-light.svg" width="860" alt="03. Systematic Trading System for Webull SG: 4 strategy ideas tested. None beat the index, and I wrote that up.">
+  <img src="art/project-trading-wide-light.svg" width="860" alt="04. Systematic Trading System for Webull SG: 4 strategy ideas tested. None beat the index, and I wrote that up.">
 </picture></a></p>
 
 A ~7,500-line Python system for Webull SG. Strategies only propose; deterministic code sizes and risk-checks every order (2% daily-loss stop, 5% drawdown breaker, kill switch). I tested four ideas, including SEC Form 4 insider buying, on a walk-forward harness with deflated Sharpe and look-ahead tests. None beat the index, and the write-ups say so. Live trading has been paused since 1 Oct 2026.<br>
@@ -49,17 +67,17 @@ A ~7,500-line Python system for Webull SG. Strategies only propose; deterministi
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-valley-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-valley-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-valley-wide-dark.svg">
-  <img src="art/project-valley-wide-light.svg" width="860" alt="04. Valley, an iOS app for shared Bible reading: 48 hours from idea to working app, as team lead with about 80% of the commits. People's Choice Award.">
+  <img src="art/project-valley-wide-light.svg" width="860" alt="05. Valley, an iOS app for shared Bible reading: 48 hours from idea to working app, as team lead with about 80% of the commits. People's Choice Award.">
 </picture></a></p>
 
-A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 3, where it won the **People's Choice Award**; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
+A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 4, where it won the **People's Choice Award**; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
 [Code](https://github.com/evanyap7/Valley) · [Demo video](https://youtu.be/yOhnSBFlQps)
 
 <p><a href="https://github.com/evanyap7/Parallel-Match"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-parallel-match-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-parallel-match-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-parallel-match-wide-dark.svg">
-  <img src="art/project-parallel-match-wide-light.svg" width="860" alt="05. Parallel Match, a what-if match simulator, with a live count of its tests in CI across the simulator, agents and front end.">
+  <img src="art/project-parallel-match-wide-light.svg" width="860" alt="06. Parallel Match, a what-if match simulator, with a live count of its tests in CI across the simulator, agents and front end.">
 </picture></a></p>
 
 A fan taps a borderline call and sees the match replayed as if it had gone the other way, with the change in win chance and its 95% interval. All clubs and players are synthetic. Built by a team of 3 for the Microsoft x Premier League hackathon, with an 18-language interface.<br>
@@ -69,7 +87,7 @@ A fan taps a borderline call and sees the match replayed as if it had gone the o
 
 ## Background
 
-BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUTD, and one of 6 recipients of the Technology Entrepreneurship Programme Scholarship. Placed 2nd at the Vietnam Grand Challenge Hackathon as strategy lead for an AI anti-vishing platform ($350M TAM, 3-year financial model).
+BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUTD, and one of 6 recipients of the SUTD STEP Scholarship. Placed 2nd at the Vietnam Grand Challenge Hackathon as strategy lead for an AI anti-vishing platform ($350M TAM, 3-year financial model).
 
 - **Univers**, AI Business Consultant intern (Aug 2026 – present): built the retrieval-grounded ESG research agent above for energy and decarbonisation consultants, and modelled a client's HVAC energy consumption with a regression model.
 - **EvanYapFitness**, founder (Sep 2024 – Jan 2026): grew an online coaching business to 30 paying clients.
