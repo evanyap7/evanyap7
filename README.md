@@ -7,6 +7,12 @@
 
 Open to **AI and software engineering internships** · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
 
+**Results**
+- **1st place**, Daytona HackSprint Singapore, Dec 2026, with [KenaCheck](https://github.com/evanyap7/kenacheck)
+- **Top 9 of 250+ participants** (finalist), QwenWork x Hashmeta AI One-Person Company Hackathon, Dec 2026, with [Chaperone](https://github.com/evanyap7/chaperone)
+- **People's Choice Award**, Indigitous #HACK SG, Nov 2026, with [Valley](https://github.com/evanyap7/Valley)
+- Earlier: **2nd place** at the Vietnam Grand Challenge Hackathon, and **top 5 of 100 entries** in the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) challenge
+
 ## Selected work
 
 <p><a href="https://github.com/evanyap7/kenacheck"><picture>
