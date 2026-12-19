@@ -9,11 +9,23 @@ Open to **AI and software engineering internships** · Singapore · [Portfolio](
 
 ## Selected work
 
+<p><a href="https://github.com/evanyap7/kenacheck"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-kenacheck-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/project-kenacheck-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/project-kenacheck-wide-dark.svg">
+  <img src="art/project-kenacheck-wide-light.svg" width="860" alt="01. KenaCheck, a scam link checker for families: 1st place at Daytona HackSprint Singapore, built in one afternoon by a team of 2.">
+</picture></a></p>
+
+<a href="https://github.com/evanyap7/kenacheck"><img src="assets/kenacheck-first-place.jpg" width="860" alt="Evan Yap and Jiawei standing under a screen that reads 1st place, JEWY, KenaCheck."></a>
+
+A relative forwards a suspicious SingPost, DBS or OCBC message. KenaCheck opens the link in a throwaway Daytona sandbox instead of on anyone's phone, reads what the page asks for, and returns a verdict in plain English and Simplified Chinese. Qwen Cloud gives the verdict, an open model on Nosana gives a second opinion that can raise the risk but never lower it, and the result lands in a family room on Alook. Each step lights up only if that service really ran. **1st place at Daytona HackSprint Singapore** (19 Dec 2026), built and demoed the same afternoon by a team of 2; 18 of 18 tests pass in CI.<br>
+[Code](https://github.com/evanyap7/kenacheck)
+
 <p><a href="https://github.com/evanyap7/telegram-personal-assistant"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-ego-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-ego-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-ego-wide-dark.svg">
-  <img src="art/project-ego-wide-light.svg" width="860" alt="01. EGO, a money and training coach on Telegram: 33 of 33 routing cases correct on my own eval set, re-run 8 Dec 2026.">
+  <img src="art/project-ego-wide-light.svg" width="860" alt="02. EGO, a money and training coach on Telegram: 33 of 33 routing cases correct on my own eval set, re-run 8 Dec 2026.">
 </picture></a></p>
 
 <a href="https://telegram-personal-assistant-sigma.vercel.app"><img src="assets/ego-voice-demo.png" width="860" alt="EGO's interactive demo. A Telegram voice memo, 'Spent 45 dollars on petrol at Shell', is transcribed, recognised as an expense and logged as SGD 45.00 under Transport, and the bot replies with a card to change the category or undo."></a>
@@ -29,7 +41,7 @@ I started EGO on 31 Aug 2026, a few weeks before Meta's Muse agent came to the M
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-chaperone-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-chaperone-wide-dark.svg">
-  <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening. Top 9 of 250+.">
+  <img src="art/project-chaperone-wide-light.svg" width="860" alt="03. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening. Top 9 of 250+.">
 </picture></a></p>
 
 A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 9 of 250+ participants** in the QwenWork x Hashmeta AI One-Person Company Hackathon (AI Governance track), pitched live to four judges in the final.<br>
@@ -39,7 +51,7 @@ A gate that every action of a one-person company's AI agents (send, pay, delete,
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-trading-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-trading-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-trading-wide-dark.svg">
-  <img src="art/project-trading-wide-light.svg" width="860" alt="03. Systematic Trading System for Webull SG: 4 strategy ideas tested. None beat the index, and I wrote that up.">
+  <img src="art/project-trading-wide-light.svg" width="860" alt="04. Systematic Trading System for Webull SG: 4 strategy ideas tested. None beat the index, and I wrote that up.">
 </picture></a></p>
 
 A ~7,500-line Python system for Webull SG. Strategies only propose; deterministic code sizes and risk-checks every order (2% daily-loss stop, 5% drawdown breaker, kill switch). I tested four ideas, including SEC Form 4 insider buying, on a walk-forward harness with deflated Sharpe and look-ahead tests. None beat the index, and the write-ups say so. Live trading has been paused since 1 Oct 2026.<br>
@@ -49,7 +61,7 @@ A ~7,500-line Python system for Webull SG. Strategies only propose; deterministi
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-valley-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-valley-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-valley-wide-dark.svg">
-  <img src="art/project-valley-wide-light.svg" width="860" alt="04. Valley, an iOS app for shared Bible reading: 48 hours from idea to working app, as team lead with about 80% of the commits. People's Choice Award.">
+  <img src="art/project-valley-wide-light.svg" width="860" alt="05. Valley, an iOS app for shared Bible reading: 48 hours from idea to working app, as team lead with about 80% of the commits. People's Choice Award.">
 </picture></a></p>
 
 A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 3, where it won the **People's Choice Award**; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
@@ -59,7 +71,7 @@ A family or church group reads one Bible plan together, each person in their own
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-parallel-match-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-parallel-match-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-parallel-match-wide-dark.svg">
-  <img src="art/project-parallel-match-wide-light.svg" width="860" alt="05. Parallel Match, a what-if match simulator, with a live count of its tests in CI across the simulator, agents and front end.">
+  <img src="art/project-parallel-match-wide-light.svg" width="860" alt="06. Parallel Match, a what-if match simulator, with a live count of its tests in CI across the simulator, agents and front end.">
 </picture></a></p>
 
 A fan taps a borderline call and sees the match replayed as if it had gone the other way, with the change in win chance and its 95% interval. All clubs and players are synthetic. Built by a team of 3 for the Microsoft x Premier League hackathon, with an 18-language interface.<br>

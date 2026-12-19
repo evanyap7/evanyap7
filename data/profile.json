@@ -11,6 +11,15 @@
   ],
   "projects": [
     {
+      "slug": "kenacheck",
+      "name": "KenaCheck",
+      "kind": "Scam link checker for families",
+      "stack": "Node.js · Daytona · Qwen Cloud · Nosana · Alook",
+      "value": "1st",
+      "label": "place, Daytona HackSprint Singapore",
+      "sub": "team of 2, built in one afternoon"
+    },
+    {
       "slug": "ego",
       "name": "EGO",
       "kind": "Money and training coach on Telegram",
