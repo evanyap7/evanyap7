@@ -70,7 +70,7 @@ A ~7,500-line Python system for Webull SG. Strategies only propose; deterministi
   <img src="art/project-valley-wide-light.svg" width="860" alt="05. Valley, an iOS app for shared Bible reading: 48 hours from idea to working app, as team lead with about 80% of the commits. People's Choice Award.">
 </picture></a></p>
 
-A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 3, where it won the **People's Choice Award**; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
+A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 4, where it won the **People's Choice Award**; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
 [Code](https://github.com/evanyap7/Valley) · [Demo video](https://youtu.be/yOhnSBFlQps)
 
 <p><a href="https://github.com/evanyap7/Parallel-Match"><picture>
