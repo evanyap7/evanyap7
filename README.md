@@ -73,17 +73,17 @@ A ~7,500-line Python system for Webull SG. Strategies only propose; deterministi
 A family or church group reads one Bible plan together, each person in their own language, and everyone's reflections are translated live. Built in 48 hours at Indigitous #HACK SG 2026 by a team of 4, where it won the **People's Choice Award**; I led it and wrote about 80% of the commits. It runs fully offline on seeded data, so the live demo couldn't be broken by bad Wi-Fi.<br>
 [Code](https://github.com/evanyap7/Valley) · [Demo video](https://youtu.be/yOhnSBFlQps)
 
-<p><a href="https://github.com/evanyap7/Parallel-Match"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-parallel-match-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="art/project-parallel-match-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="art/project-parallel-match-wide-dark.svg">
-  <img src="art/project-parallel-match-wide-light.svg" width="860" alt="06. Parallel Match, a what-if match simulator, with a live count of its tests in CI across the simulator, agents and front end.">
+<p><a href="https://github.com/evanyap7/airborne"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-airborne-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/project-airborne-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/project-airborne-wide-dark.svg">
+  <img src="art/project-airborne-wide-light.svg" width="860" alt="06. Airborne, a voice and screen agent for the Mac: 528 tests I added, 299 Python and 229 Swift, on my fork of Freefall.">
 </picture></a></p>
 
-A fan taps a borderline call and sees the match replayed as if it had gone the other way, with the change in win chance and its 95% interval. All clubs and players are synthetic. Built by a team of 3 for the Microsoft x Premier League hackathon, with an 18-language interface.<br>
-[Code](https://github.com/evanyap7/Parallel-Match) · [Demo video](https://youtu.be/Qt4DRwWWmOo)
+Hold a key, say what you want, and it clicks, types and answers inside your own Mac apps, on whichever model you pick. You can steer it while it works. It is my open source fork of [Freefall](https://github.com/walidboulanouar/freefall) by Walid Boulanouar, tuned for Claude, with cost tracking, saved routines and a voice. I added 528 tests, and it completed 16 of 18 everyday requests on the real app.<br>
+[Code](https://github.com/evanyap7/airborne)
 
-**Also:** the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the top 5 of 100 entries and was pitched live to the CEO; and an [AI research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
+**Also:** [Parallel Match](https://github.com/evanyap7/Parallel-Match) ([demo video](https://youtu.be/Qt4DRwWWmOo)), a what-if match simulator built by a team of 3 for the Microsoft x Premier League hackathon; the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the top 5 of 100 entries and was pitched live to the CEO; and an [AI research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
 
 ## Background
 

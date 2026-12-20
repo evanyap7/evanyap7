@@ -59,13 +59,13 @@
       "sub": "team lead, about 80% of commits"
     },
     {
-      "slug": "parallel-match",
-      "name": "Parallel Match",
-      "kind": "What-if match simulator",
-      "stack": "Python · React · Azure AI Foundry · MCP",
-      "value": "{tests:evanyap7/Parallel-Match}",
-      "label": "tests in CI",
-      "sub": "simulator, agents and front end"
+      "slug": "airborne",
+      "name": "Airborne",
+      "kind": "Voice and screen agent for the Mac",
+      "stack": "Python · Swift · SwiftUI · Claude API",
+      "value": "528",
+      "label": "tests I added",
+      "sub": "299 Python, 229 Swift, on my fork"
     }
   ],
   "scoreboard": [
