@@ -35,7 +35,7 @@ A relative forwards a suspicious SingPost, DBS or OCBC message. KenaCheck opens 
 </picture></a></p>
 
 A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 9 of 250+ participants** in the QwenWork x Hashmeta AI One-Person Company Hackathon (AI Governance track), pitched live to four judges in the final.<br>
-[Code](https://github.com/evanyap7/chaperone) · [Live app](https://uq2xhx6u.qwenwork.page) · [Demo video](https://youtu.be/qWG_s49Qczc)
+[Code](https://github.com/evanyap7/chaperone) · [Demo video](https://youtu.be/qWG_s49Qczc)
 
 <p><a href="https://github.com/evanyap7/telegram-personal-assistant"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-ego-narrow-dark.svg">
