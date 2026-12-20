@@ -70,7 +70,6 @@
   ],
   "scoreboard": [
     {"repo": "evanyap7/evans-trading-agent", "workflow": "ci.yml"},
-    {"repo": "evanyap7/Parallel-Match", "workflow": "ci.yml"},
     {"repo": "evanyap7/chaperone", "workflow": "ci.yml"},
     {"repo": "evanyap7/telegram-personal-assistant", "workflow": "ci.yml"},
     {"repo": "evanyap7/kenacheck", "workflow": "ci.yml"}
