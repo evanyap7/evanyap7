@@ -83,7 +83,7 @@ A family or church group reads one Bible plan together, each person in their own
 Hold a key, say what you want, and it clicks, types and answers inside your own Mac apps, on whichever model you pick. You can steer it while it works. It is my open source fork of [Freefall](https://github.com/walidboulanouar/freefall) by Walid Boulanouar, tuned for Claude, with cost tracking, saved routines and a voice. I added 528 tests, and it completed 16 of 18 everyday requests on the real app.<br>
 [Code](https://github.com/evanyap7/airborne)
 
-**Also:** [Parallel Match](https://github.com/evanyap7/Parallel-Match) ([demo video](https://youtu.be/Qt4DRwWWmOo)), a what-if match simulator built by a team of 3 for the Microsoft x Premier League hackathon; the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the top 5 of 100 entries and was pitched live to the CEO; and an [AI research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
+**Also:** the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the top 5 of 100 entries and was pitched live to the CEO; and an [AI research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
 
 ## Background
 

@@ -9,14 +9,6 @@
       "run_url": "https://github.com/evanyap7/evans-trading-agent/actions/runs/46259027197"
     },
     {
-      "repo": "evanyap7/Parallel-Match",
-      "tests": 314,
-      "suites": 0,
-      "conclusion": "success",
-      "run_date": "2026-12-08",
-      "run_url": "https://github.com/evanyap7/Parallel-Match/actions/runs/48126716474"
-    },
-    {
       "repo": "evanyap7/chaperone",
       "tests": 195,
       "suites": 0,
