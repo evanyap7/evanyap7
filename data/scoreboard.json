@@ -2,11 +2,11 @@
   "repos": [
     {
       "repo": "evanyap7/evans-trading-agent",
-      "tests": 279,
+      "tests": 299,
       "suites": 0,
       "conclusion": "success",
-      "run_date": "2026-11-29",
-      "run_url": "https://github.com/evanyap7/evans-trading-agent/actions/runs/46259027197"
+      "run_date": "2026-12-23",
+      "run_url": "https://github.com/evanyap7/evans-trading-agent/actions/runs/51349317635"
     },
     {
       "repo": "evanyap7/chaperone",
@@ -26,11 +26,11 @@
     },
     {
       "repo": "evanyap7/kenacheck",
-      "tests": 18,
+      "tests": 106,
       "suites": 0,
       "conclusion": "success",
-      "run_date": "2026-12-19",
-      "run_url": "https://github.com/evanyap7/kenacheck/actions/runs/50530774078"
+      "run_date": "2026-12-23",
+      "run_url": "https://github.com/evanyap7/kenacheck/actions/runs/51335511045"
     }
   ]
 }
