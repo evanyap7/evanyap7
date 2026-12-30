@@ -44,7 +44,7 @@
       "name_narrow": "Trading System",
       "kind": "Rules-based trading, Webull SG",
       "stack": "Python · pandas · SQLite · Webull API",
-      "value": "4",
+      "value": "5",
       "label": "strategy ideas tested",
       "sub": "none beat the index; I wrote that up"
     },
