@@ -60,7 +60,7 @@ I started EGO on 31 Aug 2026, a few weeks before Meta's Muse agent came to the M
   <img src="art/project-trading-wide-light.svg" width="860" alt="04. Systematic Trading System for Webull SG: 5 strategy ideas tested. None beat the index, and I wrote that up.">
 </picture></a></p>
 
-A ~8,200-line Python system for Webull SG. Strategies only propose; deterministic code sizes and risk-checks every order (2% daily-loss stop, 5% drawdown breaker, kill switch). I tested five ideas, including SEC Form 4 insider buying, on a walk-forward harness with deflated Sharpe and look-ahead tests. None beat the index, and the write-ups say so. Live trading has been paused since 1 Oct 2026.<br>
+A ~8,000-line Python system for Webull SG. Strategies only propose; deterministic code sizes and risk-checks every order (2% daily-loss stop, 5% drawdown breaker, kill switch). I tested five ideas, including SEC Form 4 insider buying, on a walk-forward harness with deflated Sharpe and look-ahead tests. None beat the index, and the write-ups say so. Live trading has been paused since 1 Oct 2026.<br>
 [Code](https://github.com/evanyap7/evans-trading-agent)
 
 <p><a href="https://github.com/evanyap7/Valley"><picture>
