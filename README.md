@@ -89,7 +89,7 @@ Hold a key, say what you want, and it clicks, types and answers inside your own 
 
 BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUTD, and one of 6 recipients of the SUTD STEP Scholarship. Placed 2nd at the Vietnam Grand Challenge Hackathon as strategy lead for an AI anti-vishing platform ($350M TAM, 3-year financial model).
 
-- **Univers**, AI Business Consultant intern (Aug 2026 – present): built the retrieval-grounded ESG research agent above for energy and decarbonisation consultants, and modelled a client's HVAC energy consumption with a regression model.
+- **Univers**, AI Business Consultant intern (Aug 2026 – Jan 2027): built the retrieval-grounded ESG research agent above for energy and decarbonisation consultants, and modelled a client's HVAC energy consumption with a regression model.
 - **EvanYapFitness**, founder (Sep 2024 – Jan 2026): grew an online coaching business to 30 paying clients.
 
 **Stack:** Python, TypeScript, JavaScript, Swift · Next.js, React, Node.js · Claude API, Vercel AI SDK, pandas · pytest, GitHub Actions
