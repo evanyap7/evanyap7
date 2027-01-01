@@ -83,13 +83,13 @@ A family or church group reads one Bible plan together, each person in their own
 Hold a key, say what you want, and it clicks, types and answers inside your own Mac apps, on whichever model you pick. You can steer it while it works. It is my open source fork of [Freefall](https://github.com/walidboulanouar/freefall) by Walid Boulanouar, tuned for Claude, with cost tracking, saved routines and a voice. I added 528 tests. On 18 December it completed 16 of 18 everyday requests on the real app. Cost tracking, saved routines and the voice came later and have not been scored.<br>
 [Code](https://github.com/evanyap7/airborne)
 
-**Also:** the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the top 5 of 100 entries and was pitched live to the CEO; and an [AI research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
+**Also:** the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the top 5 of 100 entries and was pitched live to the CEO; and an [ESG research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) built for energy consultants, that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
 
 ## Background
 
 BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUTD, and one of 6 recipients of the SUTD STEP Scholarship. Placed 2nd at Vietnam's Grand Challenge Hackathon (VinUniversity) as strategy lead for an AI anti-vishing platform ($350M TAM, 3-year financial model).
 
-- **Univers**, AI Business Consultant Intern (Aug 2026 – Jan 2027): built the retrieval-grounded ESG research agent above for energy and decarbonisation consultants, and modelled a client's HVAC energy consumption with a regression model.
+- **Univers**, AI Business Consultant Intern (Aug 2026 – Jan 2027): built the retrieval-grounded ESG research agent above for energy consultants, and modelled a client's HVAC energy consumption with a regression model.
 - **EvanYapFitness**, founder (Sep 2024 – Jan 2026): grew an online coaching business to 30 paying clients.
 
 **Stack:** Python, TypeScript, JavaScript, Swift · Next.js, React, Node.js · Claude API, Vercel AI SDK, pandas · pytest, GitHub Actions
