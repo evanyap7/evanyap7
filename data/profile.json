@@ -6,7 +6,7 @@
   "tagline_emphasis": "measure whether they work.",
   "stats": [
     {"value": "1st", "label": "place, Daytona HackSprint", "sub": "Singapore, Dec 2026, KenaCheck"},
-    {"value": "100/107", "label": "red-team attacks held", "sub": "Chaperone, up from 40"},
+    {"value": "100/107", "label": "attacks held or blocked", "sub": "Chaperone, my own red-team test"},
     {"value": "{tests_total}", "label": "tests passing in CI", "sub": "{tests_repos} repos, from their latest runs"}
   ],
   "projects": [
@@ -26,8 +26,8 @@
       "award": "Top 9 of 250+",
       "stack": "JavaScript · Node.js · QwenWork",
       "value": "100/107",
-      "label": "red-team attacks held",
-      "sub": "up from 40 before hardening"
+      "label": "attacks held or blocked",
+      "sub": "my own red-team test, up from 40"
     },
     {
       "slug": "ego",

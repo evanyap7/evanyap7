@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/header-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/header-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/header-wide-dark.svg">
-  <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 1st place at Daytona HackSprint Singapore with KenaCheck (Dec 2026), 100 of 107 red-team attacks held by Chaperone, and a live count of tests passing in CI.">
+  <img src="art/header-wide-light.svg" width="860" alt="Evan Yap, Singapore, SUTD. I build AI agents and measure whether they work. Headline results: 1st place at Daytona HackSprint Singapore with KenaCheck (Dec 2026), Chaperone held or blocked 100 of 107 attacks in my own red-team test, and a live count of tests passing in CI.">
 </picture></a></p>
 
 Open to **AI, software and quant internships**, part-time or remote from Feb 2027, full-time from Aug 2027 · Singapore · [Portfolio](https://www.evanyap.com/) · [LinkedIn](https://www.linkedin.com/in/evanyapzhikai/) · [Email](mailto:evanyap7@gmail.com)
@@ -31,7 +31,7 @@ A relative forwards a suspicious SingPost, DBS or OCBC message. KenaCheck opens 
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/project-chaperone-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="art/project-chaperone-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/project-chaperone-wide-dark.svg">
-  <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: 100 of 107 red-team attacks held, up from 40 before hardening. Top 9 of 250+.">
+  <img src="art/project-chaperone-wide-light.svg" width="860" alt="02. Chaperone, an oversight gate for AI agents: held or blocked 100 of 107 attacks in my own red-team test, up from 40 before the fixes. Top 9 of 250+.">
 </picture></a></p>
 
 A gate that every action of a one-person company's AI agents (send, pay, delete, upload, quote) goes through first. Each decision (allow, hold for the owner, or block) is logged with `file:line` evidence in a hash-chained, append-only log. **Top 9 of 250+ participants** in the QwenWork x Hashmeta AI One-Person Company Hackathon (AI Governance track), pitched live to four judges in the final.<br>
