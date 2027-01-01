@@ -11,7 +11,7 @@ Open to **AI, software and quant internships**, part-time or remote from Feb 202
 - **1st place**, Daytona HackSprint Singapore, Dec 2026, with [KenaCheck](https://github.com/evanyap7/kenacheck)
 - **Top 9 of 250+ participants** (finalist), QwenWork x Hashmeta AI One-Person Company Hackathon, Dec 2026, with [Chaperone](https://github.com/evanyap7/chaperone)
 - **People's Choice Award**, Indigitous #HACK SG, Nov 2026, with [Valley](https://github.com/evanyap7/Valley)
-- Earlier: **2nd place** at the Vietnam Grand Challenge Hackathon, and **top 5 of 100 entries** in the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) challenge
+- Earlier: **2nd place**, Vietnam's Grand Challenge Hackathon, VinUniversity, May 2026, and **top 5 of 100 entries** in the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) challenge
 
 ## Selected work
 
@@ -87,7 +87,7 @@ Hold a key, say what you want, and it clicks, types and answers inside your own 
 
 ## Background
 
-BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUTD, and one of 6 recipients of the SUTD STEP Scholarship. Placed 2nd at the Vietnam Grand Challenge Hackathon as strategy lead for an AI anti-vishing platform ($350M TAM, 3-year financial model).
+BEng (Engineering Systems and Design) and MSc Technology Entrepreneurship at SUTD, and one of 6 recipients of the SUTD STEP Scholarship. Placed 2nd at Vietnam's Grand Challenge Hackathon (VinUniversity) as strategy lead for an AI anti-vishing platform ($350M TAM, 3-year financial model).
 
 - **Univers**, AI Business Consultant Intern (Aug 2026 – Jan 2027): built the retrieval-grounded ESG research agent above for energy and decarbonisation consultants, and modelled a client's HVAC energy consumption with a regression model.
 - **EvanYapFitness**, founder (Sep 2024 – Jan 2026): grew an online coaching business to 30 paying clients.
