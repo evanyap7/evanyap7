@@ -11,7 +11,7 @@ Open to **AI, software and quant internships**, part-time or remote from Feb 202
 - **1st place**, Daytona HackSprint Singapore, Dec 2026, with [KenaCheck](https://github.com/evanyap7/kenacheck)
 - **Top 9 of 250+ participants** (finalist), QwenWork x Hashmeta AI One-Person Company Hackathon, Dec 2026, with [Chaperone](https://github.com/evanyap7/chaperone)
 - **People's Choice Award**, Indigitous #HACK SG, Nov 2026, with [Valley](https://github.com/evanyap7/Valley)
-- Earlier: **2nd place**, Vietnam's Grand Challenge Hackathon, VinUniversity, May 2026, and **top 5 of 100 entries** in the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) challenge
+- Earlier: **2nd place**, Vietnam's Grand Challenge Hackathon, VinUniversity, May 2026, and **Top 5 of 100 entries** in Univers' [Corporate Website Revamp Challenge](https://github.com/evanyap7/univers-homepage-revamp), pitched live to the CEO
 
 ## Selected work
 
@@ -83,7 +83,7 @@ A family or church group reads one Bible plan together, each person in their own
 Hold a key, say what you want, and it clicks, types and answers inside your own Mac apps, on whichever model you pick. You can steer it while it works. It is my open source fork of [Freefall](https://github.com/walidboulanouar/freefall) by Walid Boulanouar, tuned for Claude, with cost tracking, saved routines and a voice. I added 528 tests. On 18 December it completed 16 of 18 everyday requests on the real app. Cost tracking, saved routines and the voice came later and have not been scored.<br>
 [Code](https://github.com/evanyap7/airborne)
 
-**Also:** the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the top 5 of 100 entries and was pitched live to the CEO; and an [ESG research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) built for energy consultants, that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
+**Also:** the [Univers website revamp](https://github.com/evanyap7/univers-homepage-revamp) ([live](https://univers-homepage-revamp.vercel.app)), a 9-page, 7-language redesign that placed in the Top 5 of 100 entries in Univers' Corporate Website Revamp Challenge and was pitched live to the CEO; and an [ESG research agent](https://github.com/evanyap7/ai-research-agent) ([live](https://approved-research-agent.vercel.app)) built for energy consultants, that answers only from retrieved pages and PDFs, with cited briefs and claim checks.
 
 ## Background
 
